@@ -1,4 +1,4 @@
-## Hi there 👋
+Strive in this era to become an initiator of creating silicon-based life.
 
 <!--
 **Crucifixion-Fxl/Crucifixion-Fxl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
